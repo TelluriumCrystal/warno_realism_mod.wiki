@@ -5,6 +5,28 @@ One of the primary objectives of the realism mod is to ensure that all units use
 
 `Stat:` ~~Original value~~ _**new value**_ [reference 1] [reference 2]
 
+### Optics
+
+The optics categories have been clarified based on how well a particular unit can maintain a 360-degree scan of its surroundings. Note that optics refer to a unit's ability to detect a previously unknown enemy, _not_ their ability to target and engage a detected enemy. Some IR camera systems such as tank optics are poorly suited for this and do not significantly improve the unit's optics rating.
+
+* Bad: Vehicles with very poor crew visibility or limited situational awareness due to their intended role (e.g. cargo vehicles or artillery).
+* Mediocre: Vehicles with limited crew visibility (most vehicles that use viewports fall under this category).
+* Normal: Vehicles with high crew visibility.
+* Good: Vehicles equipped with recon equipment.
+* Very Good: Vehicles equipped with high-quality recon equipment and recon infantry with standard equipment.
+* Exceptional: Units equipped with advanced recon equipment such as thermal search cameras and ground search radars.
+
+### Stealth
+
+The stealth categories have been clarified based on how difficult it would be to spot a unit at range. Note that the human eye is particularly good at picking up moving objects, so vehicles with moving parts are generally easier to spot. Infantry are much better at hiding than vehicles. The new categories are defined as follows:
+
+* Bad: Helicopters, large-sized vehicles, and vehicles with large constantly-moving parts such as search radars.
+* Mediocre: Medium-sized vehicles and small vehicles with limited or no camouflage.
+* Good: Small vehicles and large infantry units (>6 men).
+* Exceptional: Small infantry units (<=6 men) or larger infantry units with specialized training (e.g. Spetsnaz G.R.U.).
+
+### Speed
+
 Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances a footnote will be present explaining the rationale.
 
 Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
