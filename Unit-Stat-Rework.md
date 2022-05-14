@@ -1,13 +1,17 @@
 # Overview
-One of the primary objectives of the realism mod is to ensure that all units use real-world stats wherever possible. This mod will under no circumstances use unrealistic stats for any reason, even to the detriment of gameplay. If a stat is altered from the default game value there will always be an accompanying source or justification. All stats are listed in the following formats:
+One of the primary objectives of the realism mod is to ensure that all units use real-world stats wherever possible. This mod will under no circumstances use unrealistic stats for any reason, even to the detriment of gameplay. If a stat is altered from the default game value, there will always be an accompanying source or justification. All stats are listed in the following formats:
 
 `Stat:` Original value
 
 `Stat:` ~~Original value~~ _new value_ [reference number]
 
+Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances a footnote will be present explaining the rationale.
+
+Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
+
 # Units
 
-The following is a list of all units in Warno. If a unit has a hyperlink, this will link to a page detailing the unit's stats and any realism changes. Note: [CMD] indicates unit is a command unit.
+The following is a list of all units in Warno. If a unit has a hyperlink, this will link to a page detailing the unit's stats and any realism changes. Note: [CMD] indicates the unit is a command unit.
 
 ## NATO - United States
 
