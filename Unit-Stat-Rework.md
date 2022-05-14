@@ -13,7 +13,7 @@ The following is a list of all units in Warno. If a unit has a hyperlink, this w
 
 ### Logistics
 
-M151 Mutt CP [CMD]
+[M151 Mutt CP](M151-"Mutt"#m151-mutt-cp) [CMD]
 
 M577 CPC [CMD]
 
@@ -63,7 +63,7 @@ I-TOW
 
 TOW-2
 
-M151
+[M151](M151-"Mutt"#m151)
 
 M998 Humvee
 
@@ -123,7 +123,7 @@ Scouts
 
 LRS
 
-M151A2 FAV
+[M151A2 FAV](M151-"Mutt"#m151a2-fav)
 
 OH-58C Scout
 
