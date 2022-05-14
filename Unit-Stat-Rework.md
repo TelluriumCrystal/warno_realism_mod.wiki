@@ -7,10 +7,746 @@ One of the primary objectives of the realism mod is to ensure that all units use
 
 # Units
 
-## NATO
+The following is a list of all units in Warno. If a unit has a hyperlink, this will link to a page detailing the unit's stats and any realism changes. Note: [CMD] indicates unit is a command unit.
 
-### US
+## NATO - United States
 
+### Logistics
 
+M151 Mutt CP [CMD]
 
-## PACT
+M577 CPC [CMD]
+
+UH-60A CO [CMD]
+
+M35 Supply
+
+M113A2 Supply
+
+HEMTT
+
+UH-60A Supply
+
+### Infantry and Unarmed Transports
+
+Engineers Leader [CMD]
+
+Engineers
+
+Engineers (Flash)
+
+Engineers (Dragon)
+
+Mechanized Rifles Leader [CMD]
+
+Mechanized Rifles (LAW)
+
+Mechanized Rifles
+
+Fire Team (LAW)
+
+Fire Team (AT-4)
+
+Fire Team (Dragon)
+
+Aero-Rifles
+
+Gunners
+
+Military Police
+
+Military Police (M67)
+
+Rangers
+
+I-TOW
+
+TOW-2
+
+M151
+
+M998 Humvee
+
+M35
+
+### Artillery
+
+M125 Mortar
+
+M106A2 Mortar
+
+M109A2
+
+M110A2
+
+M270 MLRS Cluster
+
+M270 MLRS
+
+### Tanks, ATGM Carriers, and Armed Transports
+
+M1 Abrams CP [CMD]
+
+M1 Abrams
+
+M1A1 Abrams CP [CMD]
+
+M1A1 Abrams
+
+M1A1(HA) Abrams
+
+M60A3 (TTS) [CMD]
+
+M60A3 (TTS)
+
+M113A3
+
+M113A3 Dragon
+
+M2A2 Bradley IFV
+
+M278 CEV
+
+M901 ITV
+
+M901A3 ITV
+
+### Recon
+
+M113A3 ACAV
+
+M150
+
+M3A1 Bradley CFV
+
+Scouts
+
+LRS
+
+M151A2 FAV
+
+OH-58C Scout
+
+OH-58D Kiowa Warrior
+
+### Anti-Air
+
+M163 Pivads
+
+M48A1 Chaparral
+
+OH-58C/S
+
+Stinger C
+
+### Helicopters
+
+AH-1F Cobra
+
+AH-1F Towcobra
+
+AH-64A Apache (Rockets)
+
+AH-64A Apache
+
+AH-64A Apache (ATGM)
+
+UH-60A Blackhawk
+
+### Fixed-Wing Aircraft
+
+A-10A (HE)
+
+A-10A Thunderbolt II
+
+EF-111A Raven
+
+F-111E (HE)
+
+F-111E (CLU)
+
+F-111E (NPLM)
+
+F-111F (HE)
+
+F-15C Eagle
+
+F-16C Fighting Falcon
+
+F-16C (CLU)
+
+F-16C (SEAD)
+
+F-4E Phantom II (AA)
+
+F-4E Phantom II (HE)
+
+F-4E Phantom II (CLU)
+
+F-4E Phantom II (NPLM)
+
+F-4G Wild Weasel
+
+## NATO - United Kingdom
+
+### Fixed-Wing Aircraft
+
+Harrier GR.3 (AA)
+
+Tornado F.3
+
+Tornado GR.1 (SEAD)
+
+## NATO - West Germany
+
+### Logistics
+
+ILTIS Führungs [CMD]
+
+Fuchs Fürer Fu. [CMD]
+
+M577GA2 [CMD]
+
+CH-35G Mun.
+
+Unimog S404 Mun.
+
+M113A1 Mun.
+
+MAN KAT 6x6 Mun.
+
+### Infantry and Unarmed Transports
+
+Fs-Jäger Führer [CMD]
+
+Fs-Jäger
+
+Jäger Führer [CMD]
+
+Jäger
+
+Pionier Führer [CMD]
+
+Pionier
+
+Pionier (FLAM)
+
+Pionier (Armbrust)
+
+Panzergrenadier Führer [CMD]
+
+Panzergrenadier (CARLG)
+
+Panzergrenadier (M113)
+
+Panzergrenadier (Marder)
+
+Feldjäger
+
+PALR MILAN 1
+
+PALR MILAN 2
+
+Fs-PALR MILAN 2
+
+Heimatschützen
+
+Sicherungs.
+
+ILTIS
+
+M40A1
+
+Unimog S404
+
+### Artillery
+
+LARS 2
+
+MARS
+
+M109A3GA1
+
+M110A2G
+
+Panzermörser
+
+### Tanks, ATGM Carriers, and Armed Transports
+
+Leopard 1A5 Führer [CMD]
+
+Leopard 1A5
+
+Leopard 1A1A1
+
+Leopard 2A3 Führer [CMD]
+
+Leopard 2A3
+
+Kanonenjagdpanzer
+
+Jaguar 1
+
+Jaguar 2
+
+M48A2GA1
+
+Marder 1A2
+
+Marder 1A2 MILAN
+
+Marder 1A3
+
+Marder 1A3 MILAN
+
+MTW M113A1G
+
+TPz Fuchs
+
+TPz Fuchs MILAN
+
+### Recon
+
+Luchs A1
+
+TPz Fuchs RASIT
+
+Alouette II
+
+BO-105M VBH
+
+Aufklärer
+
+Jäger Aufklärer
+
+Fernspaher
+
+Fs-Jäger Aufklärer
+
+### Anti-Air
+
+Fliegerfaust
+
+FRP Roland 2
+
+FRP Roland 3
+
+Gepard 1A1
+
+### Helicopters
+
+UH-1D
+
+BO-105 PAH-1
+
+BO-105 PAH-1A1
+
+BO-105M
+
+### Fixed-Wing Aircraft
+
+Alpha Jet A (RKT)
+
+Alpha Jet A (HE)
+
+Alpha Jet A (NPLM)
+
+F-104G (AA)
+
+F-104G (AT)
+
+F-4F (AA)
+
+F-4F (AT)
+
+F-4F (HE2) (Mk 82)
+
+F-4F (HE2) (Mk 83)
+
+G.91R/3 GINA (HE)
+
+G.91R/3 GINA (RKT)
+
+G.91R/3 GINA (NPLM)
+
+Tornado IDS (CLU)
+
+Tornado IDS (AT)
+
+Tornado IDS (HE)
+
+Tornado IDS (MW1)
+
+## NATO - Belgium
+
+### Logistics
+
+CVR(T) Sultan [CMD]
+
+### Tanks, ATGM Carriers, and Armed Transports
+
+CVR(T) Spartan
+
+CVR(T) Striker
+
+### Recon
+
+CVR(T) Scorpion
+
+CVR(T) Scimitar
+
+Eclaireurs
+
+## PACT - Soviet Union
+
+### Logistics
+
+BMP-1K3 [CMD]
+
+BRDM-2U [CMD]
+
+BTR-60PBK [CMD]
+
+MI-9 [CMD]
+
+MT-LB Snab.
+
+Ural-4320 Snab.
+
+### Infantry and Unarmed Transports
+
+Motorstrelki Komandir [CMD]
+
+Motorstrelki (BMP)
+
+Motorstrelki
+
+Motorstrelki (Metis)
+
+Saperi Komandir [CMD]
+
+Saperi
+
+Saperi (RPO)
+
+Fagot
+
+Konkurs
+
+GAZ-66
+
+Otdelenie Podderzhki
+
+Pulemetchiki
+
+UAZ-3151
+
+UAZ-3151 AGS-17
+
+### Artillery
+
+2S1 Gvodzdika
+
+2S3M Akatsiya
+
+BM-21 Grad
+
+BM-27 Uragan
+
+BM-30 Smerch
+
+### Tanks, ATGM Carriers, and Armed Transports
+
+T-62MK [CMD]
+
+T-62M1
+
+T-62M
+
+T-62MV
+
+T-80BVK [CMD]
+
+T-80B
+
+T-80BV
+
+T-80UK [CMD]
+
+T-80U
+
+MT-LB
+
+BMP-1P
+
+BMP-2
+
+BMP-3
+
+BRDM-2 Konkurs
+
+MT-LB Shutrum-S
+
+BTR-60PB
+
+### Recon
+
+BRDM-2
+
+Razvdka
+
+Razvdka (HVY)
+
+Spetsnaz G.R.U.
+
+BRDM-1
+
+MI-8MTA
+
+### Anti-Air
+
+2K12M3 Kub-M3
+
+ZSU-23-4M3 Biryusa
+
+2K22 Tunguska
+
+BRDM Strela-1
+
+MT-LB Strela-10M
+
+9K33M3 Osa-AKM
+
+Igla
+
+### Helicopters
+
+MI-24V (RKT)
+
+MI-24V (AA)
+
+MI-24V (AT)
+
+MI-24VP
+
+MI-2T
+
+MI-8T
+
+MI-8MT (RKT 1)
+
+MI-8MT (RKT 2)
+
+MI-8MT (RKT 3)
+
+### Fixed-Wing Aircraft
+
+MIG-23ML (AA)
+
+MIG-23MLA (AA)
+
+MIG-27K (SEAD)
+
+MIG-31M (AA)
+
+SU-24M (HE)
+
+SU-24M (CLU)
+
+SU-24M (NPLM)
+
+SU-25 (RKT)
+
+SU-25 (AT)
+
+SU-25 (CLU)
+
+SU-25 (NPLM)
+
+SU-25 (HE)
+
+SU-27S
+
+## PACT - East Germany
+
+### Logistics
+
+BTR-50PU [CMD]
+
+BMP-1K SP2 [CMD]
+
+MI-9 [CMD]
+
+SPW-40P2(K) [CMD]
+
+MT-LB Mun.
+
+MI-8T Mun.
+
+T813 Mun.
+
+### Infantry and Unarmed Transports
+
+Fs-Jäger Führer [CMD]
+
+Fs-Jäger
+
+Fs-Jäger (Metis)
+
+Motor-Schützen Führer [CMD]
+
+Motor-Schützen (BTR)
+
+Motor-Schützen
+
+Pionier Führer [CMD]
+
+Pionier
+
+Pionier (FLAM)
+
+PALR Fagot
+
+Fs-PALR Fagot
+
+PALR Konkurs
+
+FS-SPG-9
+
+Motor-Schützen (S.MG)
+
+Panzerjäger
+
+UAZ-469
+
+UAZ-469 SPG9
+
+W50 LA/A
+
+### Artillery
+
+2S1 Gwosdika
+
+2S3M Akatsiya
+
+MFRW RM-70
+
+### Tanks, ATGM Carriers, and Armed Transports
+
+KPz. T-55A Führer [CMD]
+
+KPz. T-55A
+
+KPz. T-55AM2 Führer [CMD]
+
+KPz. T-55AM2
+
+KPz. T-55AM2B
+
+KPz. T-72GM Führer [CMD]
+
+KPz. T-72GM
+
+KPz. T-72GM1
+
+KPz. T-72
+
+Flampz. TO-55
+
+MT-LB
+
+BTR-50K
+
+SPZ BMP-1 SP1
+
+SPZ BMP-1 SP2
+
+SPW-40P2 Konkurs
+
+SPW-70
+
+### Recon
+
+Aufkl. PT-76B
+
+Aufkl.Pz BRM-1
+
+BRDM-2
+
+Aurklärer
+
+Aurklärer (HVY)
+
+Spezialaufklärer
+
+Fs-Einsatzgruppe
+
+Fs-Sprengtaucher
+
+Grenzer
+
+MI-2
+
+### Anti-Air
+
+2K12M3 Kub-M3
+
+FLA-RAK. Strela-2M
+
+MT-LB Strela-10M
+
+ZSU-23-4 Shilka
+
+### Helicopters
+
+MI-24D (AA)
+
+MI-24D (AT)
+
+MI-24D (AT 2)
+
+MI-24P (AT)
+
+MI-24P (AT 2)
+
+MI-2T
+
+MI-8T
+
+MI-8TV (RKT 1)
+
+MI-8TV (RKT 2)
+
+MI-8MT (GUV)
+
+MI-8TB
+
+### Fixed-Wing Aircraft
+
+MIG-21BIS (AA)
+
+MIG-21BIS (AA2)
+
+MIG-21BIS (HE)
+
+MIG-21BIS (RKT1)
+
+MIG-23MF (AA)
+
+MIG-23ML (AA)
+
+MIG-23MF (HE)
+
+MIG-23MF (AT)
+
+MIG-29A (AA)
+
+SU-22M-4K
+
+SU-22M-4P
+
+MIG-23MF (HE)
+
+MIG-23MF (CLU)
+
+MIG-23MF (NPLM)
