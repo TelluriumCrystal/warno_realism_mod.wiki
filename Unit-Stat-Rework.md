@@ -1,9 +1,9 @@
 # Overview
-One of the primary objectives of the realism mod is to ensure that all units use real-world stats wherever possible. This mod will under no circumstances use unrealistic stats for any reason, even to the detriment of gameplay. If a stat is altered from the default game value, there will always be an accompanying source or justification. All stats are listed in the following formats:
+One of the primary objectives of the realism mod is to ensure that all units use real-world stats wherever possible. This mod will under no circumstances use unrealistic stats for any reason, even to the detriment of gameplay. If a stat is altered from the default game value, there will always be an accompanying source or rationale. Sources are referenced by number, and rationales are referenced by the letter R followed by a number. All stats are listed in the following formats:
 
 `Stat:` Original value
 
-`Stat:` ~~Original value~~ _new value_ [reference number]
+`Stat:` ~~Original value~~ _**new value**_ [reference 1] [reference 2]
 
 Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances a footnote will be present explaining the rationale.
 
