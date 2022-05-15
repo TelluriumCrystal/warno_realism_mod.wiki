@@ -23,7 +23,7 @@ The stealth categories have been clarified based on how difficult it would be to
 * Bad: Helicopters, large-sized vehicles, and vehicles with large constantly-moving parts such as search radars.
 * Mediocre: Medium-sized vehicles and small vehicles with limited or no camouflage.
 * Good: Small vehicles and large infantry units (>6 men).
-* Exceptional: Small infantry units (<=6 men) or larger infantry units with specialized training (e.g. Spetsnaz G.R.U.).
+* Exceptional: Small infantry units (≤6 men) or larger infantry units with specialized training (e.g. Spetsnaz G.R.U.).
 
 ### Speed
 
