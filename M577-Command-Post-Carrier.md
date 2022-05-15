@@ -92,7 +92,7 @@ This unit is unarmed.
 
 3. The M577 is a large-sized vehicle, meeting the requirements for a "Bad" stealth rating per the [established standard](Unit-Stat-Rework#stealth).
 
-4. The M577 crew has extremely limited visibility from the periscopes around the driver's position, which coupled with its intended role as a command post and not a frontline combatant, meets the requirements for a "Bad" optics rating per the [established standard](Unit-Stat-Rework#optics.
+4. The M577 crew has extremely limited visibility from the periscopes around the driver's position, which coupled with its intended role as a command post and not a frontline combatant, meets the requirements for a "Bad" optics rating per the [established standard](Unit-Stat-Rework#optics).
 
 5. It makes no sense for a command vehicle to not be able to detect influence in a capture zone.
 
