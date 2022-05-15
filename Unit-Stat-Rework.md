@@ -51,7 +51,7 @@ M113A2 Supply
 
 HEMTT
 
-[UH-60A](UH‐60-Black-Hawk#uh-60a-supply) Supply
+[UH-60A Supply](UH‐60-Black-Hawk#uh-60a-supply)
 
 ### Infantry and Unarmed Transports
 
