@@ -24,13 +24,13 @@ Note: this should probably be renamed to the "UH-60C CO", as that was a variant 
 
 `Transport:` No
 
-`Speed:` 270 km/h
+`Speed:` ~~270 km/h~~ _**246 km/h**_ [1] [R1]
 
 `Road Speed:` 0 km/h
 
-`Autonomy:` 35 km
+`Autonomy:` ~~35 km~~ _**1141 km**_ [1] [R2]
 
-`Fuel:` 1000 L
+`Fuel:` ~~1000 L~~ _**2725 L**_ [1]
 
 `Reveal Influence:` No
 
@@ -58,13 +58,13 @@ M240D Medium Machine Gun
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` ~~Bad~~  _**Normal**_ [R3]
 
 `Stealth:` Bad
 
 `Transport:` No
 
-`Speed:` 248 km/h
+`Speed:` ~~248 km/h~~ _**246 km/h**_ [1] [R1]
 
 `Road Speed:` 0 km/h
 
@@ -94,19 +94,19 @@ This unit is unarmed.
 
 `Max Damage:` 10
 
-`Optics:` Mediocre
+`Optics:` ~~Mediocre~~ _**Normal**_ [R3]
 
 `Stealth:` Bad
 
 `Transport:` Very light
 
-`Speed:` 270 km/h
+`Speed:` ~~270 km/h~~ _**246 km/h**_ [1] [R1]
 
 `Road Speed:` 0 km/h
 
-`Autonomy:` 35 km
+`Autonomy:` ~~35 km~~ _**1141 km**_ [1] [R2]
 
-`Fuel:` 1000 L
+`Fuel:` ~~1000 L~~ _**2725 L**_ [1]
 
 `Reveal Influence:` No
 
@@ -128,7 +128,12 @@ M240D Medium Machine Gun
 
 # Rationales
 
+1. According to [1], the maximum speed of the UH-60A at sea level and 20 C is between 143 and 155 knots TAS, depending on the aircraft's gross weight. However, it is unlikely that a UH-60A would ever fly at this speed except in absolute emergencies. Thus, a more reasonable speed to select is the speed at which the aircraft achieves its maximum range, which happens to be around 133 knots TAS (246 km/h) for all gross weights.
 
+2. According to [1], the fuel flow rate when flying at the maximum range speed is between 940 and 1140 lb/hr depending on the aircraft's gross weight. The average value will be used to calculate endurance, which is equivalent to 1040 lb/hr. JP-8 weighs about 6.7 lbs/gallon, so this converts to 587.5698 L/hr. An aircraft flying at 133 knots TAS will travel 246 km in one hour. Thus, with a total fuel capacity of 2725 L, a UH-60A will be able to travel a total distance of 1140.88 km.
+
+3. The UH-60 features a cockpit with a high degree of visibility and multiple flight crew members with a good view of the aircraft's surroundings, meeting the requirements for a "Normal" rating per the [established standard](Unit-Stat-Rework#optics).
 
 # References
 
+[1] TM 1-1520-237-10 (UH-60 Flight Manual) [https://apps.dtic.mil/sti/pdfs/ADA409934.pdf](https://apps.dtic.mil/sti/pdfs/ADA409934.pdf)
