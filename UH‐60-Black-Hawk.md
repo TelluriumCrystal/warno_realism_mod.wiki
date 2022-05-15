@@ -32,6 +32,8 @@ Note: this should probably be renamed to the "UH-60C CO", as that was a variant 
 
 `Fuel:` ~~1000 L~~ _**2725 L**_ [1]
 
+`Supply:` No
+
 `Reveal Influence:` No
 
 ### Armor Stats
@@ -67,6 +69,10 @@ M240D Medium Machine Gun
 `Speed:` ~~248 km/h~~ _**246 km/h**_ [1] [R1]
 
 `Road Speed:` 0 km/h
+
+`Autonomy:` N/A
+
+`Fuel:` N/A
 
 `Supply:` 1500
 
@@ -107,6 +113,8 @@ This unit is unarmed.
 `Autonomy:` ~~35 km~~ _**1141 km**_ [1] [R2]
 
 `Fuel:` ~~1000 L~~ _**2725 L**_ [1]
+
+`Supply:` No
 
 `Reveal Influence:` No
 
