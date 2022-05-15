@@ -31,6 +31,8 @@ Specs pulled from game `v.73487`.
 
 `Fuel:` ~~65 L~~ _**64 L**_ [3]
 
+`Supply:` No
+
 `Reveal Influence:` Yes
 
 ### Armor Stats
@@ -69,6 +71,8 @@ This unit is unarmed.
 
 `Fuel:` ~~65 L~~ _**64 L**_ [3]
 
+`Supply:` No
+
 `Reveal Influence:` Yes
 
 ### Armor Stats
@@ -106,6 +110,8 @@ This unit is unarmed.
 `Autonomy:` ~~14 km~~ _**272 km**_ [4]
 
 `Fuel:` ~~65 L~~ _**64 L**_ [3]
+
+`Supply:` No
 
 `Reveal Influence:` Yes
 
