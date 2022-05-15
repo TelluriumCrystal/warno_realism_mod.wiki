@@ -41,7 +41,7 @@ The following is a list of all units in Warno. If a unit has a hyperlink, this w
 
 [M151 Mutt CP](M151-"Mutt"#m151-mutt-cp) [CMD]
 
-M577 CPC [CMD]
+[M577 CPC](M577-Command-Post-Carrier#m577-cpc) [CMD]
 
 UH-60A CO [CMD]
 
@@ -231,7 +231,7 @@ ILTIS Führungs [CMD]
 
 Fuchs Fürer Fu. [CMD]
 
-M577GA2 [CMD]
+[M577GA2](M577-Command-Post-Carrier#m577ga2) [CMD]
 
 CH-35G Mun.
 
