@@ -43,7 +43,7 @@ The following is a list of all units in Warno. If a unit has a hyperlink, this w
 
 [M577 CPC](M577-Command-Post-Carrier#m577-cpc) [CMD]
 
-UH-60A CO [CMD]
+[UH-60A CO](UH‐60-Black-Hawk#uh-60a-co) [CMD]
 
 M35 Supply
 
@@ -51,7 +51,7 @@ M113A2 Supply
 
 HEMTT
 
-UH-60A Supply
+[UH-60A](UH‐60-Black-Hawk#uh-60a-supply) Supply
 
 ### Infantry and Unarmed Transports
 
@@ -177,7 +177,7 @@ AH-64A Apache
 
 AH-64A Apache (ATGM)
 
-UH-60A Blackhawk
+[UH-60A Blackhawk](UH‐60-Black-Hawk#uh-60a-blackhawk)
 
 ### Fixed-Wing Aircraft
 
