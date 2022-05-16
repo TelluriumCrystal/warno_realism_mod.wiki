@@ -131,7 +131,7 @@ M2HB Heavy Machine Gun
 
 # Rationales
 
-1. Based on [1] and [2] it appears the maximum possible road speed is 65 mph (104.6 km/h), however, it appears unlikely the vehicle would be driven at this speed for extended periods of time, especially with a heavy payload. Therefore, 55 mph (88.5 km/h) seems like a good realistic maximum road speed in battlefield conditions. This agrees with the stated maximum speed in [3].
+1. Based on [1] and [2], it appears the maximum possible road speed is 65 mph (104.6 km/h). However, it seems unlikely the vehicle would be driven at this speed for extended periods, especially with a heavy payload. Therefore, 55 mph (88.5 km/h) seems like a good realistic maximum road speed in battlefield conditions. This agrees with the stated maximum speed in [3].
 
 2. There are no readily available sources for maximum off-road speeds, but the M151 is known to be an effective off-road vehicle. Therefore a generous off-road speed of 35 mph (56.3 km/h) was chosen.
 
