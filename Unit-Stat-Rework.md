@@ -45,7 +45,7 @@ The following is a list of all units in Warno. If a unit has a hyperlink, this w
 
 [UH-60A CO](UH‐60-Black-Hawk#uh-60a-co) [CMD]
 
-M35 Supply
+[M35 Supply](M35#m35-supply)
 
 M113A2 Supply
 
@@ -93,7 +93,7 @@ TOW-2
 
 M998 Humvee
 
-M35
+[M35](M35#m35)
 
 ### Artillery
 
