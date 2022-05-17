@@ -22,7 +22,7 @@ Specs pulled from game `v.73487`.
 
 `Transport:` No
 
-`Speed:` ~~54 km/h~~ _**46 km/h**_ [1] [R1]
+`Speed:` ~~54 km/h~~ _**51 km/h**_ [1] [R1]
 
 `Road Speed:` ~~79 km/h~~ _**61 km/h**_ [1]
 
@@ -62,7 +62,7 @@ This unit is unarmed.
 
 `Transport:` No
 
-`Speed:` ~~59 km/h~~ _**49 km/h**_ [1] [R1]
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [1] [R1]
 
 `Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
@@ -90,15 +90,15 @@ This unit is unarmed.
 
 # Rationales
 
-1. There is limited data on the offroad performance of the M577. However, being a tracked vehicle, it likely was capable of similar speeds to its on-road performance. Therefore, a speed debuff of 15 km/h from its road speed seems appropriate.
+1. There is limited data on the offroad performance of the M577. However, being a tracked vehicle, it likely was capable of similar speeds to its on-road performance. Therefore, a speed debuff of 10 km/h from its road speed seems appropriate.
 
-2. [1] states the maximum cruise distance on road for both the M577 and M577A1 is 480 km. Because the vehicle will spend a considerable time off-road in Warno, the endurance is likely to be somewhat lower. Therefore, a range of 350 km seems appropriate.
+2. [1] states the maximum cruise distance on the road for both the M577 and M577A1 is 480 km. Because the vehicle will spend a considerable time off-road in Warno, the endurance is likely lower. Therefore, a range of 350 km seems appropriate.
 
 3. The M577 is a large-sized vehicle, meeting the requirements for a "Bad" stealth rating per the [established standard](Unit-Stat-Rework#stealth).
 
-4. The M577 crew has extremely limited visibility from the periscopes around the driver's position, which coupled with its intended role as a command post and not a frontline combatant, meets the requirements for a "Bad" optics rating per the [established standard](Unit-Stat-Rework#optics).
+4. The M577 crew has minimal visibility from the periscopes around the driver's position, which, coupled with its intended role as a command post and not a frontline combatant, meets the requirements for a "Bad" optics rating per the [established standard](Unit-Stat-Rework#optics).
 
-5. It makes no sense for a command vehicle to not be able to detect influence in a capture zone.
+5. It makes no sense for a command vehicle to be unable to detect influence in a capture zone.
 
 # References
 
