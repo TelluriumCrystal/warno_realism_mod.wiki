@@ -424,7 +424,7 @@ M240 Medium Machine Gun
 
 ## M150
 
-Note: The model for this unit is incorrect, the TOW launcher is supposed to be mounted on a column that comes out of the rear top hatch.
+Note: The model for this unit is incorrect. The TOW launcher is supposed to be mounted on a column that comes out of the rear top hatch.
 
 ### Unit Stats
 
