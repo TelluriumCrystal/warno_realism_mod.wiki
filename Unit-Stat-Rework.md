@@ -7,9 +7,9 @@ One of the primary objectives of the realism mod is to ensure that all units use
 
 ### Optics
 
-The optics categories have been clarified based on how well a particular unit can maintain a 360-degree scan of its surroundings. Note that optics refer to a unit's ability to detect a previously unknown enemy, _not_ their ability to target and engage a detected enemy. Some IR camera systems such as tank optics are poorly suited for this and do not significantly improve the unit's optics rating.
+The optics categories have been clarified based on how well a particular unit can maintain a 360-degree scan of its surroundings. Note that optics refer to a unit's ability to detect a previously unknown enemy, _not_ their ability to target and engage a detected enemy. Some IR camera systems, such as tank gun optics, are poorly suited for this and do not significantly improve the unit's optics rating.
 
-* Bad: Vehicles with very poor crew visibility or limited situational awareness due to their intended role (e.g. cargo vehicles or artillery).
+* Bad: Vehicles with very poor crew visibility or limited situational awareness due to their intended role (e.g., cargo vehicles or artillery).
 * Mediocre: Vehicles with limited crew visibility (most vehicles that use viewports fall under this category).
 * Normal: Vehicles with high crew visibility.
 * Good: Vehicles equipped with recon equipment.
@@ -23,17 +23,17 @@ The stealth categories have been clarified based on how difficult it would be to
 * Bad: Helicopters, large-sized vehicles, and vehicles with large constantly-moving parts such as search radars.
 * Mediocre: Medium-sized vehicles and small vehicles with limited or no camouflage.
 * Good: Small vehicles and large infantry units (>6 men).
-* Exceptional: Small infantry units (≤6 men) or larger infantry units with specialized training (e.g. Spetsnaz G.R.U.).
+* Exceptional: Small infantry units (≤6 men) or larger infantry units with specialized training (e.g., Spetsnaz G.R.U.).
 
 ### Speed
 
 Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances a footnote will be present explaining the rationale.
 
-Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
+Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data, if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads, to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
 
 # Units
 
-The following is a list of all units in Warno. If a unit has a hyperlink, this will link to a page detailing the unit's stats and any realism changes. Note: [CMD] indicates the unit is a command unit.
+The following is a list of all units in Warno. If a unit has a hyperlink, this will link to a page detailing the unit's stats and any realism changes. Note: [CMD] indicates a unit is a command unit.
 
 ## NATO - United States
 
@@ -47,7 +47,7 @@ The following is a list of all units in Warno. If a unit has a hyperlink, this w
 
 [M35 Supply](M35#m35-supply)
 
-M113A2 Supply
+[M113A2 Supply](M113-Armored-Personnel-Carrier#m113a2-supply)
 
 HEMTT
 
@@ -97,9 +97,9 @@ M998 Humvee
 
 ### Artillery
 
-M125 Mortar
+[M125 Mortar](M113-Armored-Personnel-Carrier#m125-mortar)
 
-M106A2 Mortar
+[M106A2 Mortar](M113-Armored-Personnel-Carrier#m106a2-mortar)
 
 M109A2
 
@@ -125,23 +125,23 @@ M60A3 (TTS) [CMD]
 
 M60A3 (TTS)
 
-M113A3
+[M113A3](M113-Armored-Personnel-Carrier#m113a3)
 
-M113A3 Dragon
+[M113A3 Dragon](M113-Armored-Personnel-Carrier#m113a3-dragon)
 
 M2A2 Bradley IFV
 
 M278 CEV
 
-M901 ITV
+[M901 ITV](M113-Armored-Personnel-Carrier#m901-itv)
 
-M901A3 ITV
+[M901A3 ITV](M113-Armored-Personnel-Carrier#m901a3-itv)
 
 ### Recon
 
-M113A3 ACAV
+[M113A3 ACAV](M113-Armored-Personnel-Carrier#m113a3-acav)
 
-M150
+[M150](M113-Armored-Personnel-Carrier#m150)
 
 M3A1 Bradley CFV
 
@@ -157,9 +157,9 @@ OH-58D Kiowa Warrior
 
 ### Anti-Air
 
-M163 Pivads
+[M163 Pivads](M113-Armored-Personnel-Carrier#m163-pivads)
 
-M48A1 Chaparral
+[M48A1 Chaparral](M113-Armored-Personnel-Carrier#m163-pivads)
 
 OH-58C/S
 
@@ -237,7 +237,7 @@ CH-35G Mun.
 
 Unimog S404 Mun.
 
-M113A1 Mun.
+[M113A1 Mun.](M113-Armored-Personnel-Carrier#m113a1-mun)
 
 MAN KAT 6x6 Mun.
 
@@ -325,7 +325,7 @@ Marder 1A3
 
 Marder 1A3 MILAN
 
-MTW M113A1G
+[MTW M113A1G](M113-Armored-Personnel-Carrier#mtw-m113a1g)
 
 TPz Fuchs
 
