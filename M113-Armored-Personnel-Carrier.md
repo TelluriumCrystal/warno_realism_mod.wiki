@@ -2,7 +2,7 @@
 
 ![A U.S. Army M113-OSV](https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Allied_Spirit_I_150126-A-LO967-001.jpg/1280px-Allied_Spirit_I_150126-A-LO967-001.jpg)
 
-The M113 series of armored personnel carriers were initially introduced in 1960. It was the first military vehicle to be mass-produced with an aluminum hull and was designed to protect against 7.62mm rounds. The series would prove to be highly versatile, both as an armored personnel carrier and in other roles such as anti-air, anti-tank, and various support roles. There is an extensive range of variants, but the primary transport variants include the M113, M113A1, M113A2, and M113A3. In Warno, some of the additional variants present include the M125 and M116A2 mortar carriers, the M901 and M901A3 TOW carriers, the M163 PIVADS, and the M148A1 Chaparral.
+The M113 series of armored personnel carriers were initially introduced in 1960. It was the first military vehicle to be mass-produced with an aluminum hull and was designed to protect against 7.62mm rounds. The series would prove to be highly versatile, both as an armored personnel carrier and in other roles such as anti-air, anti-tank, and various support roles. There is an extensive range of variants, but the primary transport variants include the M113, M113A1, M113A2, and M113A3. In Warno, some of the additional variants present include the M125 and M116A2 mortar carriers, the M150, M901, and M901A3 TOW carriers, and the M163 PIVADS.
 
 # Warno Specs
 
@@ -16,15 +16,15 @@ Specs pulled from game `v.73487`.
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
 `Autonomy:` N/A
 
@@ -56,15 +56,15 @@ This unit is unarmed.
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
 `Autonomy:` N/A
 
@@ -98,17 +98,17 @@ Note: The model of the mortar tube for this unit is too large. Switching it with
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -142,17 +142,17 @@ Note: The model of the mortar tube for this unit is too small. Switching it with
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -184,17 +184,17 @@ M2HB Heavy Machine Gun
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` Very light
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -224,17 +224,17 @@ M2HB Heavy Machine Gun
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` Very light
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [2]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -266,17 +266,17 @@ M47 Dragon II Ground-to-Ground Missile
 
 `Max Damage:` 10
 
-`Optics:` Bad
+`Optics:` Bad _**Mediocre**_ [R4]
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` Very light
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -306,17 +306,17 @@ MG3 Medium Machine Gun
 
 `Max Damage:` 10
 
-`Optics:` Normal
+`Optics:` Normal _**Mediocre**_ [R4]
 
 `Stealth:` Mediocre
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -346,17 +346,17 @@ I-TOW Ground-to-Ground Missile
 
 `Max Damage:` 10
 
-`Optics:` Normal
+`Optics:` Normal _**Mediocre**_ [R4]
 
 `Stealth:` Mediocre
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -392,11 +392,11 @@ TOW-2 Ground-to-Ground Missile
 
 `Transport:` No
 
-`Speed:` 63 km/h
+`Speed:` ~~63 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [2]
 
-`Autonomy:` 7 km
+`Autonomy:` ~~7 km~~ _**350 km/h**_ [2]
 
 `Fuel:` 360 L
 
@@ -438,11 +438,11 @@ Note: The model for this unit is incorrect. The TOW launcher is supposed to be m
 
 `Transport:` No
 
-`Speed:` 59 km/h
+`Speed:` ~~59 km/h~~ _**54 km/h**_ [R1]
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1]
 
 `Fuel:` 360 L
 
@@ -476,17 +476,17 @@ TOW Ground-to-Ground Missile
 
 `Optics:` Mediocre
 
-`Stealth:` Bad
+`Stealth:` Bad _**Mediocre**_ [R3]
 
 `Transport:` No
 
 `Speed:` 54 km/h
 
-`Road Speed:` 79 km/h
+`Road Speed:` ~~79 km/h~~ _**64 km/h**_ [1]
 
-`Autonomy:` 6 km
+`Autonomy:` ~~6 km~~ _**350 km/h**_ [1] [2]
 
-`Fuel:` 350 L
+`Fuel:` ~~350 L~~ _**360 L**_ [1] [2]
 
 `Supply:` No
 
@@ -508,7 +508,16 @@ M168 Vulcan Gatling Cannon
 
 # Rationales
 
+1. There is limited data on the offroad performance of the M113. However, being a tracked vehicle, it likely was capable of similar speeds to its on-road performance. Therefore, a speed debuff of 10 km/h from its road speed seems appropriate.
 
+2. [1] and [2] state the maximum range of all M113 variants is 480 km. Because the vehicle will spend a considerable time off-road in Warno, the endurance is likely lower. Therefore, a range of 350 km seems appropriate.
+
+3. The M113 is a medium-sized vehicle, meeting the requirements for a "Mediocre" stealth rating per the [established standard](Unit-Stat-Rework#stealth).
+
+4. The M113 crew has limited visibility from the periscopes around the driver and commander positions, which meets the requirements for a "Mediocre" optics rating per the [established standard](Unit-Stat-Rework#optics). The M150 and M113A3 ACAV are equipped with recon equipment and meet the requirement for a "Good" optics rating.
 
 # References
 
+[1] TM 9-2300-257-10 M113A1 and M113A2 Operator's Manual (1978)
+
+[2] TM 9-2350-277-10 M113A2 and M113A3 Operator's Manual (2001) [https://www.militarynewbie.com/wp-content/uploads/2013/11/TM-9-2350-277-10.pdf](https://www.militarynewbie.com/wp-content/uploads/2013/11/TM-9-2350-277-10.pdf)
