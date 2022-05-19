@@ -258,7 +258,7 @@ M2HB Heavy Machine Gun
 
 M47 Dragon II Ground-to-Ground Missile
 
-## M113A1G
+## MTW M113A1G
 
 ### Unit Stats
 
