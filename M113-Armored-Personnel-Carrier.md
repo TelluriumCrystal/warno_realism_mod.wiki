@@ -506,46 +506,6 @@ TOW Ground-to-Ground Missile
 
 M168 Vulcan Gatling Cannon
 
-## M48A1 Chaparral
-
-### Unit Stats
-
-`Unit Quality:` D | Poor
-
-`Max Damage:` 10
-
-`Optics:` Mediocre
-
-`Stealth:` Bad
-
-`Transport:` No
-
-`Speed:` 54 km/h
-
-`Road Speed:` 79 km/h
-
-`Autonomy:` 5 km
-
-`Fuel:` 420 L
-
-`Supply:` No
-
-`Reveal Influence:` No
-
-### Armor Stats
-
-`Front Armor:` 1
-
-`Side Armor:` 1
-
-`Rear Armor:` <1
-
-`Top Armor:` <1
-
-### Weapon Stats
-
-MIM-72G Surface-to-Air Missile
-
 # Rationales
 
 
