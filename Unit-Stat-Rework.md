@@ -18,7 +18,7 @@ The optics categories have been clarified based on how well a particular unit ca
 
 ### Stealth
 
-The stealth categories have been clarified based on how difficult it would be to spot a unit at range. Note that the human eye is particularly good at picking up moving objects, so vehicles with moving parts are generally easier to spot. Infantry are much better at hiding than vehicles. The new categories are defined as follows:
+The stealth categories have been clarified based on how difficult it would be to spot a unit at range. Note that the human eye is particularly good at picking up moving objects, so vehicles with moving parts are generally easier to spot. Infantry is much better at hiding than vehicles. The new categories are defined as follows:
 
 * Bad: Helicopters, large-sized vehicles, and vehicles with large constantly-moving parts such as search radars.
 * Mediocre: Medium-sized vehicles and small vehicles with limited or no camouflage.
@@ -27,9 +27,34 @@ The stealth categories have been clarified based on how difficult it would be to
 
 ### Speed
 
-Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances a footnote will be present explaining the rationale.
+Unit speed can be difficult to characterize accurately. Most combat vehicles have accurately specified road speeds that take into account a combat loadout and embarked infantry (if applicable). However, transport vehicle specifications generally state the maximum road speed possible as restricted by the transmission, which is not going to be the highest possible speed achievable while transporting a load or with a slightly degraded power train. Therefore, some vehicles may have derated speed values to take this into account. In these instances, a footnote will be present explaining the rationale.
 
 Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data, if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads, to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
+
+### Armor and Penetration
+
+Armor and penetration is an extremely complex physics problem that cannot reasonably be approximated using simple values of armor and penetration. Therefore it is impossible to create an accurate approximation of armor penetration using the armor system in Warno. This mod will, nonetheless, attempt to do so as much as possible.
+
+In general, there are three types of armor-piercing munitions in Warno: AP, HEAT, and APFSDS. AP (armor-piercing) ammo is used by small arms to penetrate lightly armored targets. This is not modeled in vanilla Warno but will be added to enable HMGs to penetrate some lightly armored targets. AP ammunition relies on the kinetic energy of the round and the density of the armor piercing component of the bullet to achieve penetration. Therefore the penetration ability of AP ammunition is inversely proportional to the engagement range.
+
+HEAT (high explosive anti-tank) weapons use a shaped charge warhead to create a hypersonic stream of molten metal to pierce armor. As a result, unlike AP and APFSDS, HEAT warheads maintain the same penetration capability regardless of the velocity they impact their target. For this reason, essentially all ATGMs use HEAT warheads. While HEAT is particularly good at penetrating homogeneous armor, it struggles against modern composite armor, slat armor, and explosive reactive armor. Tandem HEAT warheads, which combine two HEAT warheads into a single projectile, are designed to improve effectiveness against targets equipped with slat armor or ERA. This works by disabling the slat armor or ERA with the first warhead and attacking the main armor layer with the second, larger HEAT warhead.
+
+APFSDS (armor-piercing fin-stabilized discarding sabot) shells are specifically used by tanks to defeat modern armor schemes. These shells are designed to accelerate an extremely hard metal rod to high velocities and penetrate armor using pure kinetic force. For this reason, these are often referred to as "kinetic" rounds. At a high level, these work similarly to AP ammo, but the speeds involved are significantly higher, and the penetration physics are somewhat different. As a result, the penetration capability of APFSDS rounds is inversely proportional to range, although the drop-off in penetration doesn't happen as quickly as it does with AP ammo.
+
+There are currently three types of armor present in Warno: homogeneous armor, composite armor, and ERA. Homogeneous armor consists of a single continuous metal and is the simplest form of armor. Composite armor is a modern armor scheme initially developed to defend against HEAT that is also somewhat effective against APFSDS. ERA (explosive reactive armor) was specifically designed to defeat HEAT and more advanced versions can also defeat APFSDS.
+
+The way Warno handles damage appears to make it possible to introduce new armor and ammo definitions. This should make it possible to model all three types of ammo and armor separately and correctly handle their interactions. This would allow properly simulating the difference between Soviet Kontakt-1 ERA and Kontakt-5 ERA, of which only the latter was effective against APFSDS.
+
+The following armor types will be modeled (values given are RHA equivalent):
+
+#### Homogeneous Armor
+| Armor Value | RHA Equivalent |
+| ----------- | -------------- |
+|      <1     |    0-10 mm     |
+|       1     |                |
+|       1     |                |
+|       1     |                |
+|       1     |                |
 
 # Units
 
