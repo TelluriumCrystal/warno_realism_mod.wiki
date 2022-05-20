@@ -45,16 +45,33 @@ There are currently three types of armor present in Warno: homogeneous armor, co
 
 The way Warno handles damage appears to make it possible to introduce new armor and ammo definitions. This should make it possible to model all three types of ammo and armor separately and correctly handle their interactions. This would allow properly simulating the difference between Soviet Kontakt-1 ERA and Kontakt-5 ERA, of which only the latter was effective against APFSDS.
 
-The following armor types will be modeled (values given are RHA equivalent):
+Armor will be normalized to approximate RHA equivalent thicknesses:
 
-#### Homogeneous Armor
 | Armor Value | RHA Equivalent |
 | ----------- | -------------- |
-|      <1     |    0-10 mm     |
-|       1     |                |
-|       1     |                |
-|       1     |                |
-|       1     |                |
+|     <1      |      0 mm      |
+|      1      |     50 mm      |
+|      2      |    100 mm      |
+|      3      |    150 mm      |
+|      4      |    200 mm      |
+|      5      |    300 mm      |
+|      6      |    350 mm      |
+|      7      |    400 mm      |
+|      8      |    450 mm      |
+|      9      |    500 mm      |
+|      10     |    550 mm      |
+|      11     |    600 mm      |
+|      12     |    650 mm      |
+|      13     |    700 mm      |
+|      14     |    750 mm      |
+|      15     |    800 mm      |
+|      16     |    850 mm      |
+|      17     |    900 mm      |
+|      18     |    950 mm      |
+|      19     |   1000 mm      |
+|      20     |   1050 mm      |
+
+
 
 # Units
 
