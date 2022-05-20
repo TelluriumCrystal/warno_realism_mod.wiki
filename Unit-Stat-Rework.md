@@ -71,7 +71,18 @@ Armor will be normalized to approximate RHA equivalent thicknesses:
 |      19     |   1000 mm      |
 |      20     |   1050 mm      |
 
+An armor value modifier will be applied based on the type of armor and the type of projectile used. For example, a composite armor with an effective RHA of 550 mm will have an armor value of 10 vs AP/APFSDS but will have an armor value of 12 vs HEAT. The modifiers are as follows:
 
+| Armor Type            | Projectile Type | Armor Effectiveness |
+| --------------------- | --------------- | ------------------- |
+| Homogeneus            |    AP/APFSDS    |        100%         |
+| Homogeneus            |      HEAT       |        100%         |
+| Composite             |    AP/APFSDS    |        100%         |
+| Composite             |      HEAT       |        120%         |
+| Composite + Early ERA |    AP/APFSDS    |        100%         |
+| Composite + Early ERA |      HEAT       |        150%         |
+| Composite + Late ERA  |    AP/APFSDS    |        150%         |
+| Composite + Late ERA  |      HEAT       |        150%         |
 
 # Units
 
