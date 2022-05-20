@@ -31,7 +31,7 @@ Unit speed can be difficult to characterize accurately. Most combat vehicles hav
 
 Unfortunately, it is even more difficult to accurately determine the maximum offroad speed of many of these units in a similar vein. Offroad speed will vary dramatically depending on the terrain, so it is difficult to draw comparisons between actual test data, if any is available. Generally, tracked vehicles will perform better offroad than wheeled vehicles, although they don't tend to perform exceptionally well on roads, to begin with, so there isn't much of a downgrade. Wheeled vehicles will generally be forced to travel at 25-30 mph offroad due to poor traction, poorer weight distribution than tracked vehicles, and safety concerns. As with road speeds, the reasoning for instances where an offroad speed is not directly taken from a source will be explained in a footnote.
 
-### Armor and Penetration
+### Armor and Penetration Overview
 
 Armor and penetration is an extremely complex physics problem that cannot reasonably be approximated using simple values of armor and penetration. Therefore it is impossible to create an accurate approximation of armor penetration using the armor system in Warno. This mod will, nonetheless, attempt to do so as much as possible.
 
@@ -41,11 +41,15 @@ HEAT (high explosive anti-tank) weapons use a shaped charge warhead to create a 
 
 APFSDS (armor-piercing fin-stabilized discarding sabot) shells are specifically used by tanks to defeat modern armor schemes. These shells are designed to accelerate an extremely hard metal rod to high velocities and penetrate armor using pure kinetic force. For this reason, these are often referred to as "kinetic" rounds. At a high level, these work similarly to AP ammo, but the speeds involved are significantly higher, and the penetration physics are somewhat different. As a result, the penetration capability of APFSDS rounds is inversely proportional to range, although the drop-off in penetration doesn't happen as quickly as it does with AP ammo.
 
-There are currently three types of armor present in Warno: homogeneous armor, composite armor, and ERA. Homogeneous armor consists of a single continuous metal and is the simplest form of armor. Composite armor is a modern armor scheme initially developed to defend against HEAT that is also somewhat effective against APFSDS. ERA (explosive reactive armor) was specifically designed to defeat HEAT and more advanced versions can also defeat APFSDS.
+There are currently three types of armor present in Warno: homogeneous armor, composite armor, and ERA. Homogeneous armor consists of a single continuous metal and is the simplest form of armor. Composite armor is a modern armor scheme initially developed to defend against HEAT that is also somewhat effective against APFSDS. ERA (explosive reactive armor) was specifically designed to defeat HEAT and more advanced versions can also defeat APFSDS. Unfortunately, the simulation of these interactions in the vanilla game is extremely limited.
+
+In vanilla Warno, there is only one type of armor used by vehicles, which is assigned a numerical "armor value" representing the protective value of the armor. When an armor-piercing projectile is used against such a vehicle, the game compares the calculated "AP value" of the projectile vs the armor value, then looks up the appropriate damage to deal to the unit (if any) on the damage table. The current vanilla implementation deals no damage if the AP value is less than the armor value, 1 damage if it is equal, and 0.5 additional damage for every additional AP point above the armor value. There is a special case where the armor value is 1, in which case the projectile will do damage equal to its AP value. Missiles are given a separate damage table and also deal 1 damage if the AP value is less than the armor value.
 
 The way Warno handles damage appears to make it possible to introduce new armor and ammo definitions. This should make it possible to model all three types of ammo and armor separately and correctly handle their interactions. This would allow properly simulating the difference between Soviet Kontakt-1 ERA and Kontakt-5 ERA, of which only the latter was effective against APFSDS.
 
-Armor will be normalized to approximate RHA equivalent thicknesses:
+### Armor and Penetration Implementation
+
+To make the Warno armor calculations somewhat more realistic, this mod will model armor effectiveness vs three different weapon types: kinetic, HEAT, and tandem HEAT. Each of these weapon types are generally rated in terms of equivalent penetration of RHA. Similarly, armor is often rated in terms of equivalent RHA thickness versus a specific weapon type. Therefore, all vehicles will have three armor values for all four armor directions: effective protection vs kinetic, effective protection vs HEAT, and effective protection vs tandem HEAT. To equate a generic "armor value" for each of these armor effectiveness categories to RHA, the following table will be used:
 
 | Armor Value | RHA Equivalent |
 | ----------- | -------------- |
@@ -70,19 +74,13 @@ Armor will be normalized to approximate RHA equivalent thicknesses:
 |      18     |    950 mm      |
 |      19     |   1000 mm      |
 |      20     |   1050 mm      |
+|      21     |   1100 mm      |
+|      22     |   1150 mm      |
+|      23     |   1200 mm      |
+|      24     |   1250 mm      |
+|      25     |   1300 mm      |
 
-An armor value modifier will be applied based on the type of armor and the type of projectile used. For example, a composite armor with an effective RHA of 550 mm will have an armor value of 10 vs AP/APFSDS but will have an armor value of 12 vs HEAT. The modifiers are as follows:
-
-| Armor Type            | Projectile Type | Armor Effectiveness |
-| --------------------- | --------------- | ------------------- |
-| Homogeneus            |    AP/APFSDS    |        100%         |
-| Homogeneus            |      HEAT       |        100%         |
-| Composite             |    AP/APFSDS    |        100%         |
-| Composite             |      HEAT       |        120%         |
-| Composite + Early ERA |    AP/APFSDS    |        100%         |
-| Composite + Early ERA |      HEAT       |        150%         |
-| Composite + Late ERA  |    AP/APFSDS    |        150%         |
-| Composite + Late ERA  |      HEAT       |        150%         |
+Unfortunately, the Warno unit card can only display one armor value per armor direction. Therefore, until a means to mod this is discovered, the armor value displayed in the unit card will display the kinetic protection value. Note that this is only a unit card GUI limitation: the different penetration values will be accurately simulated in-game and the targeting info overlay that appears when mousing over an enemy unit when giving an attack order should remain accurate.
 
 # Units
 
